@@ -14,7 +14,7 @@ Install the plugin and add the bundled **ppl** connector.
 - Run `/ppl:explore-ppli-fit` (or ask Claude to explore your PPLI fit) to have Claude draft answers to your open questions from what it already knows. It asks you to confirm before saving, and asks before searching your other connectors for the rest.
 - Ask “Where do I stand?” or “What’s next?” at any time. Claude checks your status with ppl: whether you are taking the fit check, designing a policy, starting one, or working through underwriting tasks, and what the next step is.
 - Say “I want to move forward with a policy” to start one. Claude asks for your legal name, date of birth, where you live, and a phone number, and the ppl policy team prepares your tasks.
-- Ask “Show my policy tasks” to open the read-only task tracker. Switch between all policy tasks and your assignments, filter by state, or expand a task for details. Give Claude what one of your tasks asks for and it saves it for the policy team to review.
+- Ask “Show my policy tasks” for a summary in chat. Give Claude what one of your tasks asks for and it saves it for the policy team to review.
 - Give Claude an answer in chat, or ask “Open the PPLI fit questionnaire” to answer eleven optional questions, from your goals and family to your net worth and investment plans.
 - The questionnaire shows one card at a time. Choose Save on a card, or on a touch screen drag its Save control across, to save its answer and get the next card, or choose Skip. ppl picks the next question from what you have told it and may suggest an answer, which is saved only when you save the card.
 - Ask “What points toward or against PPLI for me?” to discuss tradeoffs and questions for your advisors. The questionnaire does not determine eligibility.
