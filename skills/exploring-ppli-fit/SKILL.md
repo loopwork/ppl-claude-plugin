@@ -3,7 +3,7 @@ name: exploring-ppli-fit
 description: Uses the PPL Insurance questionnaire to explore whether private placement life insurance (PPLI) is worth discussing with an advisor. Use when someone asks about PPLI fit or wants to review or update their answers.
 ---
 
-Start with `status`. It shows the user nothing and returns where they are on their journey with PPL Insurance (connecting PPL Insurance to Claude, the fit check, designing a policy, starting one, then underwriting tasks), what to do next, and everything saved for them. Call it again after each step, and whenever the user asks about their own answers, illustrations, policy, or tasks. After helping with what they asked, offer the next step it names.
+Start with `status`. It shows the user nothing and returns where they are on their journey with PPL Insurance (connecting PPL Insurance to Claude, the fit check, designing a policy, starting one, then underwriting tasks), what to do next, and everything saved for them. Call it again after each step, and whenever the user asks about their own answers, policy, or tasks. After helping with what they asked, offer the next step it names.
 
 When the user wants to know whether PPLI is right for them, run the fit check: open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, ask its either-or questions one at a time and save each answer with `save_fit_check`. Then talk through what the answers add up to.
 
@@ -13,8 +13,4 @@ Use `list_questions` to review the questionnaire and saved answers in text. Reco
 
 When discussing fit, use the user's answers to identify potential benefits, tradeoffs, and unanswered questions for their insurance and tax advisors.
 
-Use `scenario_planner` to compare projected balances and borrowing. Illustrations are saved to the user's account: pass `illustrationId` to change or reopen one, or new assumptions without it to start another. A new illustration starts from the user's saved annual premium and investment tax rate. The planner has no inputs: when the user asks to model something, call the tool again with the changed assumptions. In the planner, the user can switch between illustrations. Illustrations never change the user's profile answers.
-
 Call `start_policy` only when the user says they want to move forward with a policy, then save the personal details it asks for as they give them. Once the policy team has listed tasks, collect what each of the user's own tasks asks for and save it with `respond_to_task`.
-
-If the user wants a larger view and the planner stayed in chat, point them to its full screen button, at the top right.
