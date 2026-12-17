@@ -1,29 +1,41 @@
 # PPL Insurance
 
-Learn how private placement life insurance (PPLI) works, check whether it fits your situation, complete your profile, and start a policy.
+PPL Insurance connects Claude to your PPL Insurance account, so Claude can help you find out whether private placement life insurance (PPLI) fits your situation, learn how it works, and get ready to start a policy, all without leaving Claude.
 
-## Use it
+PPLI is a life insurance policy that holds investments such as hedge funds and private credit. Their growth is not taxed while it stays in the policy, and it can pass to heirs as a tax-free death benefit. It is often a fit for people with over $5M invested, such as after an exit or other liquidity event, yet few have heard of it.
 
-Install the plugin and add the bundled **PPL Insurance** connector.
+With PPL Insurance, Claude can:
 
-- Ask “Teach me about PPLI” to open Learn more: short interactive pages on the basics, two case studies, where the money goes, the steps to a policy, the rules, trusts and other structures, and advanced topics. Its page on where the premium goes covers the taxes and fees taken from each payment, what is invested, and what the account is charged during the year. Design your strategy asks Claude to start designing one.
+- Open the fit check, six cards you swipe to see whether PPLI suits you. Its result can open Learn more or Complete your profile in place.
+- Open Learn more, short interactive pages on the basics, case studies, where each premium dollar goes, the steps to a policy, the rules, trusts and other structures, and advanced topics.
+- Open Complete your profile, the questions the PPL Insurance team needs to design a policy, or fill in what it already knows from its memories and your connected accounts and confirm it with you first.
+- Save any answer you give in chat, and tell you where you are and what to do next.
+- Ask the PPL Insurance team to design your policy once your profile is complete.
 
-- Ask “Is PPLI right for me?” to take the fit check: six cards, each stating a choice that points to PPLI, such as having over $5M invested or letting wealth compound. Swipe a card right, or tap its right button, to take that choice, and left to take the other. Each answer is saved to your PPL Insurance account. The result shows what they add up to, lets you switch any answer, and has two buttons that open right there, and Claude knows what you see: Learn more opens the Learn more pages, and Design your strategy opens Complete your profile, where you can ask Claude to fill it in. You can also answer in chat.
-- Ask “Where did I leave off?” to see your next step and review answered and unanswered questions from the fit check and your profile.
-- Run `/ppl-insurance:explore-ppli-fit` (or ask Claude to fill in your profile) to have Claude gather answers to open profile questions from your conversations and connected accounts, confirm what to share with PPL Insurance, and help you finish the rest.
-- Say “I want to move forward with a policy” to start one. Claude asks for your legal name, date of birth, where you live, and a phone number, and the PPL Insurance policy team takes it from there.
-- Give Claude a fit check or profile answer in chat and it saves just that answer. Ask “Complete my profile” to open the eleven optional profile questions, from your goals and family to your net worth and investment plans.
-- Complete your profile shows one card at a time. Swipe a card right or choose Continue to save its answer, or swipe left or choose Skip. Its first card offers a faster way: Claude fills in what it knows from its memories and connected plugins, then asks you the rest.
-- Ask “What points toward or against PPLI for me?” to walk through how PPLI fits your situation and tradeoffs to weigh.
+None of this deletes anything or reaches a service outside PPL Insurance. You sign in with OAuth, and your answers stay in your PPL Insurance account, where you can review them and disconnect Claude at any time. PPL Insurance gives general educational information, not insurance, investment, tax, or legal advice.
 
-## Data
+## Set it up
 
-The plugin talks to `ppl.insure` over the Model Context Protocol. Connecting asks you to sign in to PPL Insurance, or create an account, with OAuth; Claude can then read and update your saved answers. The PPL Insurance web app shows your progress and lets you disconnect Claude.
+You need a Claude plan that allows connectors, and a PPL Insurance account, which you can create when you first connect.
 
-## Develop it
+1. In Claude, open the Connectors directory, find PPL Insurance, and choose Connect. To add it by URL instead, add a custom connector with `https://ppl.insure/mcp`.
+2. Sign in to PPL Insurance, or create an account, and choose Allow.
+3. Turn PPL Insurance on in a conversation and ask one of the things to ask below.
 
-The connector is the MCP server in this repository (`src/mcp/`). The manifest, `.mcp.json`,
-and `skills/` are generated from `context/plugin/`; edit them there and run `pnpm context:build`. `plugin/.mcp.json` points at
-production, so deploy server changes before testing them through the plugin. To load the
-plugin from a working copy in Claude Code, run `claude --plugin-dir ./plugin`. To test in
-claude.ai, zip this folder and upload it under **Plugins → Add → Upload plugin**.
+In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes the connector and the `/ppl-insurance:explore-ppli-fit` command, which helps you finish your profile.
+
+## Things to ask
+
+- “Is PPLI right for me?” opens the fit check, six cards you swipe to see whether PPLI suits you.
+- “Teach me about PPLI” opens Learn more, short interactive pages from the basics to trusts and advanced topics.
+- “Complete my profile” opens the questions the PPL Insurance team needs to design a policy. Claude can fill in what it already knows and checks with you before it saves anything.
+- “Where did I leave off?” shows your next step and what you have answered so far.
+- “Help me design my policy” asks the PPL Insurance team to design your policy, once you have answered every profile question.
+
+## Links
+
+[Docs](https://ppl.insure/docs) · [MCP server reference](https://ppl.insure/docs/mcp) · [Support](https://ppl.insure/support) · [Privacy](https://ppl.insure/privacy) · [Terms](https://ppl.insure/terms)
+
+## This repository
+
+This is the Claude plugin for PPL Insurance: its manifest, its connector (`.mcp.json`, which points at https://ppl.insure/mcp), its skills, and its commands. Each release is generated from the PPL Insurance source, so edits made here are overwritten. To load it from a clone in Claude Code, run `claude --plugin-dir <path to the clone>`.
