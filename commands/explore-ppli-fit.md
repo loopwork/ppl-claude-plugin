@@ -4,7 +4,7 @@ description: Fill in open PPLI fit questions from what Claude already knows, and
 
 Help the user finish their PPLI fit questionnaire while asking them to type as little as possible.
 
-1. Call `list_questions` and collect every question whose answer is null. If nothing is open, say so and offer to review the saved answers instead.
+1. Call `status` and collect every question in `questionnaire.questions` whose answer is null. If nothing is open, say so and offer to review the saved answers instead.
 
 2. For each open question, check what you already know about the user without searching: this conversation, your memory of past conversations, and anything already in your context from their other connectors. Draft an answer only when you are confident in it, and note where it came from. Do not guess; an estimate the user gave you counts, but an inference from indirect hints does not.
 
