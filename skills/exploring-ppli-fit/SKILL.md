@@ -13,4 +13,4 @@ To complete the profile, open `answer_questions` for the questionnaire, one card
 
 When discussing fit, use the user's answers to identify potential benefits, tradeoffs, and unanswered questions for their insurance and tax advisors.
 
-Call `start_policy` only when the user says they want to move forward with a policy, then save the personal details it asks for as they give them. Once the policy team has listed tasks, collect what each of the user's own tasks asks for and save it with `respond_to_task`.
+Call `start_policy` only when the user says they want to move forward with a policy, then save the personal details it asks for as they give them.
