@@ -17,6 +17,6 @@ Help the user finish their PPLI fit questionnaire while asking them to type as l
 
 5. After the user replies, save each confirmed or corrected answer with `answer_question`, in the user's words or yours as they approved, keeping estimates, currencies, and time frames. Then research only the questions the user approved, using only the connectors they approved. Show what you found with its source, and save each answer only after the user confirms it.
 
-6. For questions still open at the end, offer `answer_questions` or let the user answer in chat. The form chooses its own follow-up questions. Leave any suggestions for the user to review and save on the card.
+6. For questions still open at the end, offer `answer_questions` or let the user answer in chat.
 
 Never save an answer the user has not seen, and never search a connector the user has not approved for this.

@@ -8,19 +8,17 @@ Install the plugin and add the bundled **PPL Insurance** connector.
 
 - Ask “Where does my premium go?” to see where each of the first three premium payments goes: the taxes and fees taken from it, what is invested, and what the account is charged during the year. Tap a charge to see what it is and who gets it, or open Example assumptions to change them.
 
-- Ask “Is PPLI right for me?” to take the fit check: six cards, each stating a choice that points to PPLI, such as having over $5M invested or letting wealth compound. Swipe a card right, or tap its right button, to take that choice, and left to take the other. Each answer is saved to your PPL Insurance account. The result shows what they add up to, lets you switch any answer, and has buttons that ask Claude to explain PPLI or design a policy. You can also answer in chat.
+- Ask “Is PPLI right for me?” to take the fit check: six cards, each stating a choice that points to PPLI, such as having over $5M invested or letting wealth compound. Swipe a card right, or tap its right button, to take that choice, and left to take the other. Each answer is saved to your PPL Insurance account. The result shows what they add up to, lets you switch any answer, and has buttons that ask Claude to explain PPLI or to design your strategy, which starts by completing your profile. You can also answer in chat.
 - Ask “What PPLI questions have I answered?” for a text review.
 - Run `/ppl-insurance:explore-ppli-fit` (or ask Claude to explore your PPLI fit) to have Claude draft answers to your open questions from what it already knows. It asks you to confirm before saving, and asks before searching your other connectors for the rest.
 - Say “I want to move forward with a policy” to start one. Claude asks for your legal name, date of birth, where you live, and a phone number, and the PPL Insurance policy team takes it from there.
-- Give Claude an answer in chat, or ask “Open the PPLI fit questionnaire” to answer eleven optional questions, from your goals and family to your net worth and investment plans.
-- The questionnaire shows one card at a time. Choose Save on a card, or on a touch screen drag its Save control across, to save its answer and get the next card, or choose Skip. PPL Insurance picks the next question from what you have told it and may suggest an answer, which is saved only when you save the card.
+- Give Claude an answer in chat, or ask “Complete my profile” to answer eleven optional questions, from your goals and family to your net worth and investment plans.
+- Complete your profile shows one card at a time. Swipe a card right or choose Continue to save its answer, or swipe left or choose Skip. Its first card offers a faster way: Claude fills in what it knows from its memories and connected plugins, then asks you the rest.
 - Ask “What points toward or against PPLI for me?” to discuss tradeoffs and questions for your advisors. The questionnaire does not determine eligibility.
 
 ## Data
 
 The plugin talks to `ppl.lpwk.net` over the Model Context Protocol. Connecting asks you to sign in to PPL Insurance, or create an account, with OAuth; Claude can then read and update your saved answers. The PPL Insurance web app shows your progress and lets you disconnect Claude.
-
-To choose a follow-up question, PPL Insurance sends your saved questionnaire answers and notes from your PPL Insurance workspace to OpenAI Decisions through Cloudflare. It can suggest a starting value, such as a dollar amount you mentioned. Skip leaves the question unanswered.
 
 ## Develop it
 
