@@ -1,7 +1,7 @@
 {
 	"name": "ppl-insurance",
 	"displayName": "PPL Insurance",
-	"version": "0.1.8",
+	"version": "0.1.9",
 	"description": "Explore whether private placement life insurance (PPLI) could fit your needs. Review questions and answers in chat, fill out the questionnaire, or see how taxes and fees affect your premium.",
 	"author": {
 		"name": "Loopwork",
