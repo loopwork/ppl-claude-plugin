@@ -6,7 +6,6 @@ Explore whether private placement life insurance (PPLI) could be worth discussin
 
 Install the plugin and add the bundled **ppl** connector.
 
-- Ask “What is PPLI?” to step through an interactive explainer: what the policy is, how premiums are paid, how the money compounds, what it is invested in, how borrowing works, and the restrictions.
 - Ask “Where does my premium go?” to see where each of the first three premium payments goes: the taxes and fees taken from it, what is invested, and what the account is charged during the year. Tap a charge to see what it is and who gets it, or open Example assumptions to change them.
 - Ask “Compare PPLI with taxable investing” to model premium payments, tax, costs, and borrowing. In chat the planner shows a bar chart of the policy and a taxable account at 5, 10, 20, and 30 years; its full screen button adds a line chart, the outcomes, and the assumptions. To change anything, ask Claude, such as “pay over five years”. Each illustration is saved to your account: keep several and switch between them. New illustrations start from your saved annual premium and tax rate.
 
