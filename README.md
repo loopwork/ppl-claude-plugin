@@ -6,7 +6,7 @@ Explore whether private placement life insurance (PPLI) could be worth discussin
 
 Install the plugin and add the bundled **PPL Insurance** connector.
 
-- Ask “Where does my premium go?” to see where each of the first three premium payments goes: the taxes and fees taken from it, what is invested, and what the account is charged during the year. Tap a charge to see what it is and who gets it, or open Example assumptions to change them.
+- Ask “Teach me about PPLI” to open Learn more: short interactive pages on the basics, two case studies, where the money goes, the steps to a policy, the rules, trusts and other structures, and advanced topics. Ask “Where does my premium go?” to open its page on the taxes and fees taken from each payment, what is invested, and what the account is charged during the year. Design your policy asks Claude to start designing one.
 
 - Ask “Is PPLI right for me?” to take the fit check: six cards, each stating a choice that points to PPLI, such as having over $5M invested or letting wealth compound. Swipe a card right, or tap its right button, to take that choice, and left to take the other. Each answer is saved to your PPL Insurance account. The result shows what they add up to, lets you switch any answer, and has buttons that ask Claude to explain PPLI or to design your strategy, which starts by completing your profile. You can also answer in chat.
 - Ask “What PPLI questions have I answered?” for a text review.

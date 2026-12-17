@@ -7,7 +7,7 @@ PPL Insurance helps the user with three things: finding out whether PPLI could b
 
 When the user wants to know whether PPLI is right for them, run the fit check: open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, ask its either-or questions one at a time and save each answer with `save_fit_check`. Then talk through what the answers add up to.
 
-When the user asks what PPLI is or how it works, explain it in chat. When they ask what a policy costs or where their premium goes, open `premium_breakdown`.
+When the user wants to learn more about PPLI, open `learn_more`, an index of short interactive pages, and answer their questions in chat. When they ask about one of its topics, such as what a policy costs or where their premium goes, open it on that page with `topic`.
 
 Use `list_questions` to review the questionnaire and saved answers in text. Record an answer the user gives in chat with `answer_question`; PPL Insurance keeps the values the question asks for, such as one dollar amount, so tell the user when the saved answer leaves out something they said. Open `answer_questions`, "Complete your profile", for the questionnaire, one card at a time; each card the user saves reaches your context. When the user asks you to fill in their profile, save every answer you can support from your memories, connected plugins, and the conversation, then ask the rest one at a time.
 
