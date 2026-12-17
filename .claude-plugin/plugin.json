@@ -1,7 +1,7 @@
 {
 	"name": "ppl-insurance",
 	"displayName": "PPL Insurance",
-	"version": "0.1.32",
+	"version": "0.1.33",
 	"description": "Explore whether private placement life insurance (PPLI) could fit your needs. Review questions and answers in chat, fill out the questionnaire, or learn how PPLI works through short interactive pages.",
 	"author": {
 		"name": "Loopwork",
@@ -16,10 +16,10 @@
 		"tax planning",
 		"wealth planning"
 	],
-	"homepage": "https://ppl.lpwk.net",
+	"homepage": "https://ppl.insure",
 	"repository": "https://github.com/loopwork/ppl-claude-plugin",
-	"documentationUrl": "https://ppl.lpwk.net/docs",
-	"supportUrl": "https://ppl.lpwk.net/support",
-	"privacyPolicyUrl": "https://ppl.lpwk.net/privacy",
-	"termsOfServiceUrl": "https://ppl.lpwk.net/terms"
+	"documentationUrl": "https://ppl.insure/docs",
+	"supportUrl": "https://ppl.insure/support",
+	"privacyPolicyUrl": "https://ppl.insure/privacy",
+	"termsOfServiceUrl": "https://ppl.insure/terms"
 }

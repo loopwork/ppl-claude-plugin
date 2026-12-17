@@ -18,7 +18,7 @@ Install the plugin and add the bundled **PPL Insurance** connector.
 
 ## Data
 
-The plugin talks to `ppl.lpwk.net` over the Model Context Protocol. Connecting asks you to sign in to PPL Insurance, or create an account, with OAuth; Claude can then read and update your saved answers. The PPL Insurance web app shows your progress and lets you disconnect Claude.
+The plugin talks to `ppl.insure` over the Model Context Protocol. Connecting asks you to sign in to PPL Insurance, or create an account, with OAuth; Claude can then read and update your saved answers. The PPL Insurance web app shows your progress and lets you disconnect Claude.
 
 ## Develop it
 
