@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"ppl": {
+			"type": "http",
+			"url": "https://ppl.lpwk.net/mcp"
+		}
+	}
+}

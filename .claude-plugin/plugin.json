@@ -1,0 +1,11 @@
+{
+	"name": "ppl",
+	"displayName": "ppl",
+	"version": "0.1.0",
+	"description": "Explore whether private placement life insurance (PPLI) could fit your needs. Review questions and answers in chat, fill out the questionnaire, or compare a policy with a taxable investment in the scenario planner.",
+	"author": {
+		"name": "Loopwork",
+		"url": "https://loopwork.com"
+	},
+	"license": "UNLICENSED"
+}
