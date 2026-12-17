@@ -22,7 +22,7 @@ You need a Claude plan that allows connectors, and a PPL Insurance account, whic
 2. Sign in to PPL Insurance, or create an account, and choose Allow.
 3. Turn PPL Insurance on in a conversation and ask one of the things to ask below.
 
-In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes the connector and the `/ppl-insurance:explore-ppli-fit` command, which helps you finish your profile.
+In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes the connector and the `/ppl-insurance:get-started` command, which walks you through the fit check, Learn more, and your profile.
 
 ## Things to ask
 
