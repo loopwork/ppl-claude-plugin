@@ -1,16 +1,14 @@
 ---
 name: exploring-ppli-fit
-description: Uses the PPL Insurance questionnaire to explore whether private placement life insurance (PPLI) is worth discussing with an advisor. Use when someone asks about PPLI fit or wants to review or update their answers.
+description: Learn about private placement life insurance (PPLI), check fit, complete a profile, and start a policy with PPL Insurance. Use when someone asks about PPLI, tax-efficient investing after a liquidity event, or their PPL Insurance profile or policy.
 ---
 
-PPL Insurance helps the user with three things: finding out whether PPLI could be a good fit, learning more about PPLI, and completing their profile so a policy can be designed. The user can do each one themselves in a widget, and you can help by answering the questions you already know the answer to.
+PPL Insurance helps the user check whether PPLI could be a good fit, learn how PPLI works, complete their profile to design a policy, and start a policy. The user can do each activity interactively in a widget, and you can also fill in answers you already know.
 
-When the user wants to know whether PPLI is right for them, run the fit check: open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, ask its either-or questions one at a time and save each answer with `answer_question`. Then talk through what the answers add up to.
+When the user wants to know whether PPLI is right for them, open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, save their answers with `answer_question` and walk through what the answers point toward and any tradeoffs.
 
-When the user wants to learn more about PPLI, open `learn_more`, an index of short interactive pages, and answer their questions in chat. When they ask about one of its topics, such as what a policy costs or where their premium goes, open it on that page with `topic`.
+When the user wants to learn more about PPLI, open `learn_more`, an index of short interactive pages, and answer their questions in chat. When they ask about a specific topic, such as what a policy costs or where their premium goes, pass `topic` to open that page directly.
 
-Use `status` to check the current journey stage, next step, and saved or unanswered questions in the fit check and profile. Record an answer the user gives in chat with `answer_question`; PPL Insurance keeps the values the question asks for, such as one dollar amount, so tell the user when the saved answer leaves out something they said. Open `complete_profile`, "Complete your profile", for the questionnaire, one card at a time; each card the user saves reaches your context. When the user asks you to fill in their profile, save every answer you can support from your memories, connected plugins, and the conversation, then ask the rest one at a time.
+Use `status` to check the current journey stage, next step, and saved or unanswered questions in the fit check and profile. Record an answer given in chat with `answer_question`; PPL Insurance stores structured values, such as one dollar amount, so mention anything the saved value left out. Open `complete_profile` ("Complete your profile") for the interactive flow; each saved card reaches your context. When the user asks you to fill in their profile, save every answer you can support from memory, connected tools, and the conversation, then ask the rest.
 
-When discussing fit, use the user's answers to identify potential benefits, tradeoffs, and unanswered questions for their insurance and tax advisors.
-
-Call `start_policy` only when the user says they want to move forward with a policy, then save the personal details it asks for as they give them.
+Call `start_policy` when the user says they want to move forward with a policy, and save the personal details it asks for as they share them.
