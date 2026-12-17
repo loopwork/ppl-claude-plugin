@@ -12,7 +12,7 @@ Install the plugin and add the bundled **PPL Insurance** connector.
 - Ask “Where did I leave off?” to see your next step and review answered and unanswered questions from the fit check and your profile.
 - Run `/ppl-insurance:explore-ppli-fit` (or ask Claude to explore your PPLI fit) to have Claude draft answers to your open questions from what it already knows. It asks you to confirm before saving, and asks before searching your other connectors for the rest.
 - Say “I want to move forward with a policy” to start one. Claude asks for your legal name, date of birth, where you live, and a phone number, and the PPL Insurance policy team takes it from there.
-- Give Claude an answer in chat, or ask “Complete my profile” to answer eleven optional questions, from your goals and family to your net worth and investment plans.
+- Give Claude a fit check or profile answer in chat and it saves just that answer. Ask “Complete my profile” to open the eleven optional profile questions, from your goals and family to your net worth and investment plans.
 - Complete your profile shows one card at a time. Swipe a card right or choose Continue to save its answer, or swipe left or choose Skip. Its first card offers a faster way: Claude fills in what it knows from its memories and connected plugins, then asks you the rest.
 - Ask “What points toward or against PPLI for me?” to discuss tradeoffs and questions for your advisors. The questionnaire does not determine eligibility.
 

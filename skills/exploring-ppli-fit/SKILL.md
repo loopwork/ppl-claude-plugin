@@ -5,7 +5,7 @@ description: Uses the PPL Insurance questionnaire to explore whether private pla
 
 PPL Insurance helps the user with three things: finding out whether PPLI could be a good fit, learning more about PPLI, and completing their profile so a policy can be designed. The user can do each one themselves in a widget, and you can help by answering the questions you already know the answer to.
 
-When the user wants to know whether PPLI is right for them, run the fit check: open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, ask its either-or questions one at a time and save each answer with `save_fit_check`. Then talk through what the answers add up to.
+When the user wants to know whether PPLI is right for them, run the fit check: open `fit_check`, a deck of cards they swipe right or left, which saves each answer. When they answer in chat instead, ask its either-or questions one at a time and save each answer with `answer_question`. Then talk through what the answers add up to.
 
 When the user wants to learn more about PPLI, open `learn_more`, an index of short interactive pages, and answer their questions in chat. When they ask about one of its topics, such as what a policy costs or where their premium goes, open it on that page with `topic`.
 
