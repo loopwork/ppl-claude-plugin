@@ -1,6 +1,6 @@
 {
 	"mcpServers": {
-		"ppl": {
+		"ppl-insurance": {
 			"type": "http",
 			"url": "https://ppl.lpwk.net/mcp"
 		}
