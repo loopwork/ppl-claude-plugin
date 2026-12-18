@@ -1,6 +1,8 @@
 # PPL Insurance
 
-PPL Insurance connects Claude to your PPL Insurance account, so Claude can help you find out whether private placement life insurance (PPLI) fits your situation, learn how it works, and get ready to start a policy, all without leaving Claude.
+PPL Insurance connects Claude to your PPL Insurance account, so Claude can help you find out whether private placement life insurance (PPLI) fits your situation, learn how it works, and request a consultation with the PPL Insurance team, all without leaving Claude.
+
+**Not insurance advice.** PPL Insurance and Claude give general educational information, not insurance, investment, tax, or legal advice. The fit check and Learn more pages use published ranges and examples, not quotes. Talk to a licensed insurance professional and your own advisers before you decide anything.
 
 PPLI is a life insurance policy that holds investments such as hedge funds and private credit. Their growth is not taxed while it stays in the policy, and it can pass to heirs as a tax-free death benefit. It is often a fit for people with over $5M invested, such as after an exit or other liquidity event, yet few have heard of it.
 
@@ -8,9 +10,9 @@ With PPL Insurance, Claude can:
 
 - Open the fit check, six cards you swipe to see whether PPLI suits you. Its result can open Learn more or Complete your profile in place.
 - Open Learn more, short interactive pages on the basics, case studies, where each premium dollar goes, the steps to a policy, the rules, trusts and other structures, and advanced topics.
-- Open Complete your profile, the questions the PPL Insurance team needs to design a policy, or fill in what it already knows from its memories and your connected accounts and confirm it with you first.
+- Open Complete your profile, your goals, family, and finances, or fill in what it already knows from its memories and your connected accounts and confirm it with you first.
 - Save any answer you give in chat, and tell you where you are and what to do next.
-- Ask the PPL Insurance team to design your policy once your profile is complete.
+- Ask the PPL Insurance team to get in touch for a consultation once your profile is complete. No tool quotes, applies for, or binds a policy.
 
 None of this deletes anything or reaches a service outside PPL Insurance. You sign in with OAuth, and your answers stay in your PPL Insurance account, where you can review them and disconnect Claude at any time. PPL Insurance gives general educational information, not insurance, investment, tax, or legal advice.
 
@@ -28,9 +30,9 @@ In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes 
 
 - “Is PPLI right for me?” opens the fit check, six cards you swipe to see whether PPLI suits you.
 - “Teach me about PPLI” opens Learn more, short interactive pages from the basics to trusts and advanced topics.
-- “Complete my profile” opens the questions the PPL Insurance team needs to design a policy. Claude can fill in what it already knows and checks with you before it saves anything.
+- “Complete my profile” opens your profile questions, from your goals and family to your finances. Claude can fill in what it already knows and checks with you before it saves anything.
 - “Where did I leave off?” shows your next step and what you have answered so far.
-- “Help me design my policy” asks the PPL Insurance team to design your policy, once you have answered every profile question.
+- “I'd like a consultation about PPLI” asks the PPL Insurance team to get in touch, once you have answered every profile question. It does not quote, apply for, or bind a policy.
 
 ## Links
 
