@@ -1,8 +1,8 @@
 {
 	"name": "ppl-insurance",
 	"displayName": "PPL Insurance",
-	"version": "0.1.47",
-	"description": "Explore whether private placement life insurance (PPLI) could fit you, learn how it works through short interactive pages, and fill out your profile in chat. General information, not insurance advice.",
+	"version": "0.1.48",
+	"description": "See whether private placement life insurance (PPLI) fits you, right in Claude. Ask \"Is PPLI right for me?\" to swipe a six-card fit check, \"Teach me about PPLI\" for short interactive pages on costs, rules, and trusts, or \"Complete my profile\" and Claude fills in what it knows, then asks you the rest. When you're ready, request a consultation with the PPL Insurance team. General information, not insurance advice.",
 	"author": {
 		"name": "PPL Insurance",
 		"url": "https://ppl.insure"
@@ -20,5 +20,6 @@
 	"documentationUrl": "https://ppl.insure/docs",
 	"supportUrl": "https://ppl.insure/support",
 	"privacyPolicyUrl": "https://ppl.insure/privacy",
-	"termsOfServiceUrl": "https://ppl.insure/terms"
+	"termsOfServiceUrl": "https://ppl.insure/terms",
+	"icon": "./.claude-plugin/icon.png"
 }
