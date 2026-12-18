@@ -1,7 +1,7 @@
 {
 	"name": "ppl-insurance",
 	"displayName": "PPL Insurance",
-	"version": "0.1.42",
+	"version": "0.1.43",
 	"description": "Explore whether private placement life insurance (PPLI) could fit you, learn how it works through short interactive pages, and fill out your profile in chat. General information, not insurance advice.",
 	"author": {
 		"name": "PPL Insurance",

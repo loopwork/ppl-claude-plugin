@@ -24,7 +24,7 @@ You need a Claude plan that allows connectors, and a PPL Insurance account, whic
 2. Sign in to PPL Insurance, or create an account, and choose Allow.
 3. Turn PPL Insurance on in a conversation and ask one of the things to ask below.
 
-In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes the connector and the `/ppl-insurance:get-started` command, which walks you through the fit check, Learn more, and your profile.
+In Claude Code or Cowork, add the PPL Insurance plugin from Claude's plugin directory instead. It includes the connector and a get started command that walks you through the fit check, Learn more, and your profile.
 
 ## Things to ask
 
@@ -37,7 +37,3 @@ In Claude Code or Cowork, install the PPL Insurance plugin instead. It includes 
 ## Links
 
 [Docs](https://ppl.insure/docs) · [MCP server reference](https://ppl.insure/docs/mcp) · [Support](https://ppl.insure/support) · [Privacy](https://ppl.insure/privacy) · [Terms](https://ppl.insure/terms)
-
-## This repository
-
-This is the Claude plugin for PPL Insurance: its manifest, its connector (`.mcp.json`, which points at https://ppl.insure/mcp), its skills, and its commands. Each release is generated from the PPL Insurance source, so edits made here are overwritten. To load it from a clone in Claude Code, run `claude --plugin-dir <path to the clone>`.
