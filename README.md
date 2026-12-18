@@ -1,4 +1,4 @@
-# PPLInsure
+# PPL Insurance
 
 PPLInsure connects Claude to your PPLInsure account, so Claude can help you find out whether private placement life insurance (PPLI) fits your situation, learn how it works, and request a consultation with the PPLInsure team, all without leaving Claude.
 
