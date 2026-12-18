@@ -8,7 +8,7 @@ PPLI is a life insurance policy that holds investments such as hedge funds and p
 
 With PPL Insurance, Claude can:
 
-- Open the fit check, six cards you swipe to see whether PPLI suits you. Its result can open Learn more or Complete your profile in place.
+- Open the fit check, six questions you swipe through to see whether PPLI suits you. Its result can open Learn more or Complete your profile in place.
 - Open Learn more, short interactive pages on the basics, case studies, where each premium dollar goes, the steps to a policy, the rules, trusts and other structures, and advanced topics.
 - Open Complete your profile, your goals, family, and finances, or fill in what it already knows from its memories and your connected accounts and confirm it with you first.
 - Save any answer you give in chat, and tell you where you are and what to do next.
@@ -28,7 +28,7 @@ In Claude Code or Cowork, add the PPL Insurance plugin from Claude's plugin dire
 
 ## Things to ask
 
-- “Is PPLI right for me?” opens the fit check, six cards you swipe to see whether PPLI suits you.
+- “Is PPLI right for me?” opens the fit check, six questions you swipe through to see whether PPLI suits you.
 - “Teach me about PPLI” opens Learn more, short interactive pages from the basics to trusts and advanced topics.
 - “Complete my profile” opens your profile questions, from your goals and family to your finances. Claude can fill in what it already knows and checks with you before it saves anything.
 - “Where did I leave off?” shows your next step and what you have answered so far.
